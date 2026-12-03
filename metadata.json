@@ -1,0 +1,8 @@
+{
+  "name": "WebShield",
+  "description": "WebShield – Web Application Security Risk Assessment System. Assess. Identify. Improve.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
